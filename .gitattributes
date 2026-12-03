@@ -1,0 +1,14 @@
+# Cross-platform line endings (Windows & Linux)
+* text=auto
+
+# Linux / macOS shell scripts must use LF
+/gradlew        text eol=lf
+*.sh            text eol=lf
+
+# Windows batch scripts must use CRLF
+*.bat           text eol=crlf
+*.cmd           text eol=crlf
+
+# Binary files
+*.jar           binary
+*.png           binary
