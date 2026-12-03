@@ -37,6 +37,10 @@ dependencies {
 
 	// Fabric API. This is technically optional, but you probably want it anyway.
 	modImplementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
+
+	// WebSocket library for Java, used for client-server communication in the mod.
+	implementation "org.java-websocket:Java-WebSocket:1.5.7"
+	include "org.java-websocket:Java-WebSocket:1.5.7"
 }
 
 processResources {
